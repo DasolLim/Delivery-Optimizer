@@ -1,0 +1,10 @@
+^C:\DATABASE MANAGEMENT\MULTI-STOP-OPTIMIZER\BACKEND\BUILD\CMAKEFILES\43907A4CDAB5AD153D3FA19F42A7B458\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Database Management/multi-stop-optimizer/backend" "-BC:/Database Management/multi-stop-optimizer/backend/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Database Management/multi-stop-optimizer/backend/build/multi_stop_optimizer.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,3 @@
+C:/Database Management/multi-stop-optimizer/backend/build/CMakeFiles/backend.dir
+C:/Database Management/multi-stop-optimizer/backend/build/CMakeFiles/ALL_BUILD.dir
+C:/Database Management/multi-stop-optimizer/backend/build/CMakeFiles/ZERO_CHECK.dir

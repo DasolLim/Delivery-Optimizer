@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Database Management/multi-stop-optimizer/backend/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

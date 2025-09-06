@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi-Stop Delivery Route</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="container">
+    <!-- Directions Panel -->
+    <div id="directions-panel">
+        <div id="mode-buttons">
+            <button class="mode active" data-mode="DRIVING">🚗</button>
+            <button class="mode" data-mode="WALKING">🚶</button>
+            <button class="mode" data-mode="BICYCLING">🚲</button>
+            <button class="mode" data-mode="TRANSIT">🚌</button>
+        </div>
+
+        <div id="stops-list">
+            <div class="stop">
+                <input type="text" placeholder="Enter starting point" class="location-input">
+                <span class="remove-stop" title="Remove Stop">✖</span>
+            </div>
+        </div>
+
+        <button id="add-stop">+ Add destination</button>
+
+        <div id="route-summary">
+            <p><strong>Time:</strong> <span id="total-time">0 mins</span></p>
+            <p><strong>Distance:</strong> <span id="total-distance">0 km</span></p>
+        </div>
+    </div>
+
+    <!-- Map -->
+    <div id="map"></div>
+</div>
+
+<!-- Google Maps API -->
+<script async
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAOVYRIgupAurZup5y1PRh8Ismb1A3lLao&libraries=places&callback=initMap">
+</script>
+
+<!-- App Logic -->
+<script src="app.js" defer></script>
+</body>
+</html>
